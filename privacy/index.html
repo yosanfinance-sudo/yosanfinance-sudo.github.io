@@ -22,8 +22,8 @@
 <h2>3. Google Drive backup</h2>
 <p>If you turn on backup, Yosan asks for the <code>drive.file</code> permission. This lets Yosan create and read only the backup files it makes in a "Yosan-Backup" folder in your own Google Drive. Yosan cannot see any other files in your Drive. Backups normally go straight from your phone to your Drive, and in some cases pass through Yosan's server on the way. The server may keep an encrypted access token so it can do this, and does not keep a copy of your backup. A backup contains your Yosan records, including the text of payment messages that Yosan detected. You can disconnect Drive at any time in the app, and you can delete the backup files from your Drive yourself.</p>
 
-<h2>4. SMS, notifications and microphone (optional)</h2>
-<p>If you allow it, Yosan reads incoming bank SMS messages and payment app notifications to detect transactions, and uses the microphone when you choose voice entry. Messages are read and matched on your phone, and detected transactions are kept there for you to review. Our server does not store them. Text from a detected payment message leaves your phone in two cases only: inside a Google Drive backup, if you turn backup on, and as a short extract with long numbers masked, if you ask the AI assistant about those transactions. Voice entry uses your phone's own speech recognition service; Yosan receives only the text. You can turn these permissions off in Android settings at any time.</p>
+<h2>4. SMS, notifications and voice entry (optional)</h2>
+<p>If you allow it, Yosan reads incoming bank SMS messages and payment app notifications to detect transactions. Messages are read and matched on your phone, and detected transactions are kept there for you to review. Our server does not store them. Text from a detected payment message leaves your phone in two cases only: inside a Google Drive backup, if you turn backup on, and as a short extract with long numbers masked, if you ask the AI assistant about those transactions. Voice entry uses your phone's own speech recognition service; Yosan receives only the text. You can turn these permissions off in Android settings at any time.</p>
 
 <h2>5. AI features (optional)</h2>
 <p>If you use the AI assistant or AI statement import, the text you send (your question, or the statement text you import, with relevant transaction details) is sent through Yosan's server to the AI provider whose API key you added in Settings: Google Gemini, Anthropic Claude, OpenAI or Groq. AI statement import uses Gemini only, when Yosan cannot read a statement on your phone. Versions released from January 2027 ask you first each time. The data is used only to answer that request and is not stored by Yosan. The provider handles it under its own terms. Without a key, these features stay off.</p>
@@ -32,7 +32,7 @@
 <p>We use your email address to send account emails, such as a welcome email, alerts when someone signs in to your account, and one-time verification codes. Sign-in alerts show the device model and Android version used. We do not send marketing emails.</p>
 
 <h2>7. Feedback</h2>
-<p>If you send feedback from the app, we store the message and rating you give, with your app version, phone model and Android version, linked to your account if you are signed in, so we can read and reply to it.</p>
+<p>If you send feedback from the app, we store the message and rating you give, with your app version, phone model and Android version, linked to your account if you are signed in, so we can read and reply to it. If you report an answer from Yosan AI, we receive your reason and comment, the AI provider's name and your app version, and the answer itself unless you untick it, by email.</p>
 
 <h2>8. How we use and share information</h2>
 <ul>
