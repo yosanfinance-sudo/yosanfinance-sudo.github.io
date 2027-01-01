@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Yosan (Android app, package <code>yosan.finance</code>) · Last updated: 7 December 2026</p>
+<p class="muted">Yosan (Android app, packages <code>yosan.finance.grx</code> and <code>yosan.finance</code>) · Last updated: 1 January 2027</p>
 
 <p>This policy explains what information Yosan collects, how it is used, and the choices you have. By using Yosan you agree to this policy.</p>
 
@@ -17,28 +17,28 @@
 <p>The financial records you create in Yosan (transactions, accounts, categories and rules, loans, investments and work expenses) are stored in a database on your phone. They are not uploaded to our server for storage.</p>
 
 <h2>2. Google Sign-In</h2>
-<p>When you sign in with Google, we receive your Google account ID, name, email address and profile picture. Yosan's server verifies the sign-in with Google and keeps a small account record (these details, sign-in times and basic preferences such as currency and theme) so you can stay signed in on your device. We do not receive your Google password.</p>
+<p>When you sign in with Google, we receive your Google account ID, name, email address and profile picture. Yosan's server verifies the sign-in with Google and keeps a small account record (these details, first sign-in and last active times, and basic preferences such as currency and theme) so you can stay signed in on your device. We do not receive your Google password.</p>
 
 <h2>3. Google Drive backup</h2>
-<p>If you turn on backup, Yosan asks for the <code>drive.file</code> permission. This lets Yosan create and read only the backup files it makes in a "Yosan-Backup" folder in your own Google Drive. Yosan cannot see any other files in your Drive. To make a backup or restore one, your backup data passes through Yosan's server on its way to or from your Drive; the server keeps an encrypted access token so it can do this, and does not keep a copy of your backup. You can disconnect Drive at any time in the app, and you can delete the backup files from your Drive yourself.</p>
+<p>If you turn on backup, Yosan asks for the <code>drive.file</code> permission. This lets Yosan create and read only the backup files it makes in a "Yosan-Backup" folder in your own Google Drive. Yosan cannot see any other files in your Drive. Backups normally go straight from your phone to your Drive, and in some cases pass through Yosan's server on the way. The server may keep an encrypted access token so it can do this, and does not keep a copy of your backup. A backup contains your Yosan records, including the text of payment messages that Yosan detected. You can disconnect Drive at any time in the app, and you can delete the backup files from your Drive yourself.</p>
 
 <h2>4. SMS, notifications and microphone (optional)</h2>
-<p>If you allow it, Yosan reads incoming bank SMS messages and payment app notifications to detect transactions, and uses the microphone when you choose voice entry. This is processed on your phone, and detected transactions are kept on your device for you to review. These messages are not sent to our server. You can turn these permissions off in Android settings at any time.</p>
+<p>If you allow it, Yosan reads incoming bank SMS messages and payment app notifications to detect transactions, and uses the microphone when you choose voice entry. Messages are read and matched on your phone, and detected transactions are kept there for you to review. Our server does not store them. Text from a detected payment message leaves your phone in two cases only: inside a Google Drive backup, if you turn backup on, and as a short extract with long numbers masked, if you ask the AI assistant about those transactions. Voice entry uses your phone's own speech recognition service; Yosan receives only the text. You can turn these permissions off in Android settings at any time.</p>
 
 <h2>5. AI features (optional)</h2>
-<p>If you use the AI assistant or AI statement import, the text you send (your question, or the statement text you import, with relevant transaction details) is sent through Yosan's server to Google's Gemini API to produce an answer. It is used only to answer that request and is not stored by Yosan. Google's handling of this data is covered by Google's own terms.</p>
+<p>If you use the AI assistant or AI statement import, the text you send (your question, or the statement text you import, with relevant transaction details) is sent through Yosan's server to the AI provider whose API key you added in Settings: Google Gemini, Anthropic Claude, OpenAI or Groq. AI statement import uses Gemini only, when Yosan cannot read a statement on your phone. Versions released from January 2027 ask you first each time. The data is used only to answer that request and is not stored by Yosan. The provider handles it under its own terms. Without a key, these features stay off.</p>
 
 <h2>6. Emails</h2>
-<p>We use your email address to send account emails, such as a welcome email, alerts when someone signs in to your account, and one-time verification codes. We do not send marketing emails.</p>
+<p>We use your email address to send account emails, such as a welcome email, alerts when someone signs in to your account, and one-time verification codes. Sign-in alerts show the device model and Android version used. We do not send marketing emails.</p>
 
 <h2>7. Feedback</h2>
-<p>If you send feedback from the app, we store the message you write, linked to your account if you are signed in, so we can read and reply to it.</p>
+<p>If you send feedback from the app, we store the message and rating you give, with your app version, phone model and Android version, linked to your account if you are signed in, so we can read and reply to it.</p>
 
 <h2>8. How we use and share information</h2>
 <ul>
 <li>We use the information above only to run Yosan's features: sign-in, backup, AI answers, account emails and support.</li>
 <li>We do not sell your data, use it for advertising, or share it with data brokers.</li>
-<li>We share data only with the services needed to run these features (Google for sign-in, Drive and Gemini; our hosting and email providers), or when required by law.</li>
+<li>We share data only with the services needed to run these features (Google for sign-in and Drive; the AI provider you choose; our hosting and email providers), or when required by law.</li>
 </ul>
 
 <h2>9. Google user data</h2>
@@ -48,7 +48,7 @@
 <p>Data sent between the app and our server is encrypted in transit (HTTPS). Stored access tokens are encrypted. No method is perfectly secure, but we work to protect your information.</p>
 
 <h2>11. Keeping and deleting your data</h2>
-<p>You can delete your Yosan account from within the app. This removes your account and sign-in data from our server. Data on your phone is removed when you clear the app's data or uninstall it. Backup files in your Google Drive stay under your control and can be deleted from Drive. You can also email us to ask for deletion.</p>
+<p>You can delete your Yosan account from within the app, or ask us to delete it on our <a href="../delete-account/">account deletion page</a>. This removes your account and sign-in data from our server. We keep a note of the deletion (your email address and the dates) for 90 days. Feedback you sent is kept without the link to your account, unless you ask us to delete it too. Data on your phone is removed when you clear the app's data or uninstall it. Backup files in your Google Drive stay under your control and can be deleted from Drive.</p>
 
 <h2>12. Children</h2>
 <p>Yosan is not meant for children under 13, and we do not knowingly collect their information.</p>
